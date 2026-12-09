@@ -61,9 +61,9 @@ Follow these 4 steps once before your booking:
   - **AC Classes (`1A`, `2A`, `3A`, `3E`, `CC`, `EC`):** `09:59:59` IST
   - **Non-AC (`SL`, `2S`):** `10:59:59` IST
   - **General (`GN`):** `07:59:59` IST
-- **Auto-Arm Timing `[Optional]`:** In **Settings → Engine timing**, set **Auto-arm before open (seconds)** (default `90s`) so the app prepares your session before the window opens.
+- **Auto-Arm Timing `[Optional]`:** In **Settings → Engine timing**, **Auto-arm before open (seconds)** defaults to `180s` (3 minutes) so the app prepares your session early.
 - **Custom / Test Time `[Optional]`:** If you change `AC / SL / GN open time` to a custom time today for testing, the engine waits until your scheduled time before querying availability or entering the IRCTC passenger-submit gate (`minPsgnInputTime`).
-- Click **Start** on the **Runner** tab 2–3 minutes before the window opens. Solve the login/review CAPTCHA in the floating popup when prompted, then scan the UPI QR to complete payment.
+- **Start at least `2:59` (~3 minutes) before window open `[Recommended]`:** Click **Start** on the **Runner** tab at least **2 min 59 sec before `10:00` / `11:00`**. If Akamai blocks or a login error occurs, you still have enough time to **Stop / Exit and launch again** cleanly before the window opens. Solve the login/review CAPTCHA in the floating popup when prompted, then scan the UPI QR to complete payment.
 
 ---
 
